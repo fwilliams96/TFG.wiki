@@ -41,7 +41,7 @@ La primera acción es realizar una partida da sin tocar ningún ajuste del perfi
 
 Una vez hecho estas 3 acciones, debéis ir al siguiente cuestionario y responder a las preguntas que se encuentran dentro. Dentro se piden datos básicos como el email registrado en el videojuego, la edad y el sexo. Estos datos solo serán utilizados para extraer resultados del videojuego con diferentes usuarios, no se usarán para otros motivos ni se compartirán. 
 
-El link es el siguiente:
+El link del cuestionario es el siguiente:
 https://docs.google.com/forms/d/e/1FAIpQLSf97dE6UlPquQPxGvztWNcOfTplOHU9L4mZD_nGDlUvotBTRw/viewform?usp=sf_link
 
 Gracias por vuestra atención.
