@@ -8,22 +8,28 @@ Para ello se deben seguir los siguientes puntos:
 1) En primer lugar, podéis descargar el APK del siguiente link:
 https://drive.google.com/file/d/1YL9124V-kxSiwTGdJHhF1qfm1ji0XMlA/view?usp=sharing
 
-2) Una vez realizado esto, debéis instalarlo dando permisos en ajustes de seguridad tal y como se puede ver en la siguiente imagen:
+2) Una vez realizado esto, debéis instalarlo dando permisos en ajustes de seguridad, tal y como se puede ver en la siguiente imagen:
 
 [[https://github.com/fwilliams96/TFG/blob/master/Docs/OrigenDesconocido.jpg|alt=permisos]]
 
+3) Una vez se instale e inicie el videojuego, hay que registrarse introduciendo el correo electrónico y una contraseña.
+A continuación, enumero los principales conceptos necesarios para realizar una partida en el videojuego. 
+* Ver todas las cartas adquiridas:
+Cuando se abre el videojuego, por defecto se abre la pantalla de inventario, donde se pueden ver todas las cartas que el videojuego te ha proporcionado, al registrarte el juego te da 8 cartas iniciales pero en total existen 20 cartas diferentes.
+Si tocas una carta se abrirán las opciones de la carta. Estas opciones son para visualizar la carta, aumentar su progreso y evolucionarla.
+*Editar mazo de batalla
+El mazo de batalla, es el mazo con el que irás a batallar, este dispone de 8 cartas, y se puede cambiar en el menú de batalla. La primera vez que inicias el juego, no tiene mucho sentido cambiar el mazo puesto que solo se dispondrá de 8 cartas.
+*Iniciar partida
+Para iniciar partida se debe ir al menú de batalla, en la opción de "jugar". Una vez hecho esto se mostrarán los dos jugadores en medio y cada uno irá para su esquina del tablero. Luego se repartirán las primeras 4 cartas disponibles para cada uno y finalmente se empieza el turno un jugador aleatoriamente (tú o la máquina).
+
+4) Después de haber realizado mínimo unas 3 partidas, debéis ir al siguiente cuestionario y responder a las preguntas que se encuentran dentro. Dentro se piden datos básicos como el email, la edad y el sexo.
+
+El link es el siguiente:
+https://docs.google.com/forms/d/e/1FAIpQLSf97dE6UlPquQPxGvztWNcOfTplOHU9L4mZD_nGDlUvotBTRw/viewform?usp=sf_link
 
 
-Estoy cursando el último año de mi grado en Ingeniería Informática y por ello he de realizar un Trabajo de Fin de Grado (TFG).
-He decidido realizar una aplicación movil en Android destinada, primeramente, a compartir datos mientras un usuario está conduciendo y, como segundo propósito, visualizar los datos de éste. Todo ello en tiempo real.
 
-Para obtener opiniones y orientación de cara al desarrollo de la aplicación comparto con vosotros esta encuesta que estaría muy agradecido que contestarais (duración aproximada de 5 minutos) y mas aún que la compartierais. Contra más datos pueda recoger más util será la aplicación.
-
-Totalmente anónima.
-
-Encuesta en catalán: https://goo.gl/forms/2vwrGXhEkPoYIO8h1
-Encuesta en castellano: https://goo.gl/forms/U9gjiSuICPWrZa5C2
 
 Gracias por vuestra atención.
 
-Gabriel Rodriguez Chafino
+Francisco Javier Williams Monardez.
