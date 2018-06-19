@@ -18,14 +18,20 @@ A continuación, enumero los conceptos necesarios sobre para responder a las pre
 Cuando se abre el videojuego, por defecto se abre la pantalla de inventario, donde se pueden ver todas las cartas que el videojuego te ha proporcionado, al registrarte el juego te da 8 cartas iniciales pero en total existen 20 cartas diferentes.
 Si tocas una carta se abrirán las opciones de la carta. Estas opciones son para visualizar la carta, añadir item (aumentar su progreso) y evolucionarla.
 
+[[https://github.com/fwilliams96/TFG/blob/master/Docs/aumentarProgreso.png|alt=aumentarProgreso]]
+
 Además de las cartas, arriba a la derecha se puede ver la sección de ítems, donde se encuentran los elementos del juego que tenéis hasta el momento, y los cuales sirven para aumentar el progreso de una carta.
 * Editar mazo de batalla:
 El mazo de batalla, es el mazo con el que iréis a batallar, dispone de 8 cartas, y se puede cambiar en el menú de batalla. La primera vez que se inicia el juego no tiene mucho sentido cambiar el mazo puesto que solo se dispondrá de 8 cartas.
+
+[[https://github.com/fwilliams96/TFG/blob/master/Docs/editarMazo.png|alt=editarMazo]]
 
 * Cambiar configuración de la partida: 
 Dentro del menú perfil (el de más la derecha), hay un menú de ajustes que también muestra el nivel y experiencia del jugador. La configuración de partida es la sección de la derecha llamada > parametrización. Esta se aplica tanto para la recolección de ítems como en la batalla y especifica el formato en que se mostrarán los números. En el caso de ítems servirá para indicar si se mostrarán en forma de unidades, fracciones o porcentajes (sección items del menú inventario).
 En el caso de batalla, servirá para indicar como se mostrará el daño de los jugadores y la vida del jugador contrincante.
 Si se usan los tipos configuración porcentaje o fracciones, aportan más experiencia al jugador (subir de nivel) que si se usan enteros.
+
+[[https://github.com/fwilliams96/TFG/blob/master/Docs/menuPerfil.png|alt=ajustesPerfil]]
 
 * Iniciar partida:
 Para iniciar partida se debe ir al menú de batalla, en la opción de "jugar". Una vez hecho esto se mostrarán los dos jugadores en medio y cada uno irá para su esquina del tablero. Luego se repartirán las primeras 4 cartas disponibles para cada uno y finalmente se empieza el turno un jugador aleatoriamente (vosotros o la máquina).
