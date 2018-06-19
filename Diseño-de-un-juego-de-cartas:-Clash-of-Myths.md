@@ -9,6 +9,8 @@ Para ello se deben seguir los siguientes puntos:
 https://drive.google.com/file/d/1YL9124V-kxSiwTGdJHhF1qfm1ji0XMlA/view?usp=sharing
 
 2) Una vez realizado esto, debéis instalarlo dando permisos:
+[[https://github.com/fwilliams96/TFG/OrigenDesconocido.png|alt=permisos]]
+
 
 
 Estoy cursando el último año de mi grado en Ingeniería Informática y por ello he de realizar un Trabajo de Fin de Grado (TFG).
