@@ -37,10 +37,16 @@ Si se usan los tipos configuración porcentaje o fracciones, aportan más experi
 
 * Iniciar partida:
 Para iniciar partida se debe ir al menú de batalla, en la opción de "jugar". Una vez hecho esto se mostrarán los dos jugadores en medio y cada uno irá para su esquina del tablero. Luego se repartirán las primeras 4 cartas disponibles para cada uno y finalmente se empieza el turno un jugador aleatoriamente (vosotros o la máquina).
+Dentro de la partida, existen dos tipos de cartas: las criaturas y las mágicas. Ambos son llamados en el juego como entes, la criatura o mágica aparece una vez se ha lanzado una carta al terreno de batalla.
+Cuando el turno es vuestro, podéis realizar dos acciones: tirar cartas a vuestro terreno de batalla, en caso de que se dispongáis del maná suficiente (se marca con el borde de color verde) o realizar una acción con algún ente que tengáis. 
+Para usar el ente, debe estar marcado con el borde de color verde (al igual que las cartas), ya que apenas se lanza un ente al terreno de batalla no se puede realizar ninguna acción con él. Una vez está listo, dependiendo del tipo de ente se pueden realizar dos cosas:
+1) Activar un efecto, en caso de que se trate de una mágica (existen 4 diferentes). Las mágicas solo son de un uso, una vez activada desaparece del terreno de batalla.
+2) Cuando se lanza una criatura al terreno de batalla, se deberá elegir si se quiere posicionar en ataque o defensa. Si se encuentra en posición de ataque y se encuentra preparada, se puede atacar al enemigo (si el enemigo no tiene entes en la mesa puedes atacarlo directamente!!). En cambio si se encuentra en defensa, no se puede atacar. La diferencia radica en que una carta de defensa bloquea el daño recibido (absorbiendo tanto daño como defensa tenga), y en caso de morir, el daño recibido a vuestro jugador será la resta del ataque del enemigo menos la defensa de vuestra criatura. 
+Cabe añadir que si se ataca con una criatura, no se puede volver a posición de defensa en el mismo turno.
 
 [[https://github.com/fwilliams96/TFG/blob/master/Docs/batalla.png|alt=batalla]]
 
-4) Después de haber entendido como funciona el juego, se os pide un mínimo de 3 acciones antes de contestar al cuestionario. 
+4) Después de haber entendido como funciona el juego, se os pedirá un mínimo de 3 acciones antes de contestar al cuestionario. 
 La primera acción es realizar una partida sin tocar ningún ajuste del perfil, la segunda cambiando el tipo de configuración de batalla a porcentaje y la tercera (sin llegar a hacer una partida) se trata de modificar la configuración de item a fracción y posteriormente añadir un item a cualquier carta en el menú inventario.
 
 Una vez hecho estas 3 acciones, debéis ir al siguiente cuestionario y responder a las preguntas que se encuentran dentro. Dentro se piden datos básicos como el email registrado en el videojuego, la edad y el sexo. Estos datos solo serán utilizados para extraer resultados del videojuego con diferentes usuarios, no se usarán para otros motivos ni se compartirán. 
