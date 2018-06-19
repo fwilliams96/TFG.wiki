@@ -18,7 +18,9 @@ A continuación, enumero los conceptos necesarios sobre para responder a las pre
 Cuando se abre el videojuego, por defecto se abre la pantalla de inventario, donde se pueden ver todas las cartas que el videojuego te ha proporcionado, al registrarte el juego te da 8 cartas iniciales pero en total existen 20 cartas diferentes.
 Si tocas una carta se abrirán las opciones de la carta. Estas opciones son para visualizar la carta, añadir item (aumentar su progreso) y evolucionarla.
 
-[[https://github.com/fwilliams96/TFG/blob/master/Docs/aumentarProgreso.png|alt=aumentarProgreso]]
+[[https://github.com/fwilliams96/TFG/blob/master/Docs/opcionesCarta.png|alt=aumentarProgreso]]
+
+Nota: Dentro de la opción añadir item, el ítem se añade solo con tocarlo.
 
 Además de las cartas, arriba a la derecha se puede ver la sección de ítems, donde se encuentran los elementos del juego que tenéis hasta el momento, y los cuales sirven para aumentar el progreso de una carta.
 * Editar mazo de batalla:
