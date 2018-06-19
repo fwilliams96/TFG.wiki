@@ -17,8 +17,10 @@ A continuación, enumero los principales conceptos necesarios para realizar una 
 * Ver todas las cartas adquiridas:
 Cuando se abre el videojuego, por defecto se abre la pantalla de inventario, donde se pueden ver todas las cartas que el videojuego te ha proporcionado, al registrarte el juego te da 8 cartas iniciales pero en total existen 20 cartas diferentes.
 Si tocas una carta se abrirán las opciones de la carta. Estas opciones son para visualizar la carta, aumentar su progreso y evolucionarla.
+
 *Editar mazo de batalla
 El mazo de batalla, es el mazo con el que irás a batallar, este dispone de 8 cartas, y se puede cambiar en el menú de batalla. La primera vez que inicias el juego, no tiene mucho sentido cambiar el mazo puesto que solo se dispondrá de 8 cartas.
+
 *Iniciar partida
 Para iniciar partida se debe ir al menú de batalla, en la opción de "jugar". Una vez hecho esto se mostrarán los dos jugadores en medio y cada uno irá para su esquina del tablero. Luego se repartirán las primeras 4 cartas disponibles para cada uno y finalmente se empieza el turno un jugador aleatoriamente (tú o la máquina).
 
