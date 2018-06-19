@@ -13,7 +13,7 @@ https://drive.google.com/file/d/1YL9124V-kxSiwTGdJHhF1qfm1ji0XMlA/view?usp=shari
 [[https://github.com/fwilliams96/TFG/blob/master/Docs/OrigenDesconocido.jpg|alt=permisos]]
 
 3) Una vez se instale e inicie el videojuego, hay que registrarse introduciendo el correo electrónico y una contraseña.
-A continuación, enumero los conceptos necesarios sobre para responder a las preguntas del test sin problemas. 
+A continuación, enumero los conceptos necesarios para responder a las preguntas del test sin problemas. 
 * Ver todas las cartas adquiridas:
 Cuando se abre el videojuego, por defecto se abre la pantalla de inventario, donde se pueden ver todas las cartas que el videojuego te ha proporcionado, al registrarte el juego te da 8 cartas iniciales pero en total existen 20 cartas diferentes.
 Si tocas una carta se abrirán las opciones de la carta. Estas opciones son para visualizar la carta, añadir item (aumentar su progreso) y evolucionarla.
