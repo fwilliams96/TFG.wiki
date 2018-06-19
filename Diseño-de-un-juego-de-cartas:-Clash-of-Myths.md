@@ -18,7 +18,7 @@ A continuación, enumero los conceptos necesarios sobre para responder a las pre
 Cuando se abre el videojuego, por defecto se abre la pantalla de inventario, donde se pueden ver todas las cartas que el videojuego te ha proporcionado, al registrarte el juego te da 8 cartas iniciales pero en total existen 20 cartas diferentes.
 Si tocas una carta se abrirán las opciones de la carta. Estas opciones son para visualizar la carta, añadir item (aumentar su progreso) y evolucionarla.
 
-[[https://github.com/fwilliams96/TFG/blob/master/Docs/opcionesCarta.png|alt=aumentarProgreso]]
+[[https://github.com/fwilliams96/TFG/blob/master/Docs/opcionesCarta.png|alt=opcionesCarta]]
 
 Nota: Dentro de la opción añadir item, el ítem se añade solo con tocarlo.
 
@@ -38,6 +38,8 @@ Si se usan los tipos configuración porcentaje o fracciones, aportan más experi
 * Iniciar partida:
 Para iniciar partida se debe ir al menú de batalla, en la opción de "jugar". Una vez hecho esto se mostrarán los dos jugadores en medio y cada uno irá para su esquina del tablero. Luego se repartirán las primeras 4 cartas disponibles para cada uno y finalmente se empieza el turno un jugador aleatoriamente (vosotros o la máquina).
 
+[[https://github.com/fwilliams96/TFG/blob/master/Docs/batalla.png|alt=batalla]]
+
 4) Después de haber entendido como funciona el juego, se os pide un mínimo de 3 acciones antes de contestar al cuestionario. 
 La primera acción es realizar una partida da sin tocar ningún ajuste del perfil, la segunda cambiando el tipo de configuración de batalla a porcentaje y la tercera (sin llegar a hacer una partida) se trata de modificar la configuración de item a fracción y posteriormente añadir un item a cualquier carta en el menú inventario.
 
@@ -45,6 +47,8 @@ Una vez hecho estas 3 acciones, debéis ir al siguiente cuestionario y responder
 
 El link del cuestionario es el siguiente:
 https://docs.google.com/forms/d/e/1FAIpQLSf97dE6UlPquQPxGvztWNcOfTplOHU9L4mZD_nGDlUvotBTRw/viewform?usp=sf_link
+
+Y ahora, ¡divertíos!
 
 Gracias por vuestra atención.
 
