@@ -41,7 +41,7 @@ Para iniciar partida se debe ir al menú de batalla, en la opción de "jugar". U
 [[https://github.com/fwilliams96/TFG/blob/master/Docs/batalla.png|alt=batalla]]
 
 4) Después de haber entendido como funciona el juego, se os pide un mínimo de 3 acciones antes de contestar al cuestionario. 
-La primera acción es realizar una partida da sin tocar ningún ajuste del perfil, la segunda cambiando el tipo de configuración de batalla a porcentaje y la tercera (sin llegar a hacer una partida) se trata de modificar la configuración de item a fracción y posteriormente añadir un item a cualquier carta en el menú inventario.
+La primera acción es realizar una partida sin tocar ningún ajuste del perfil, la segunda cambiando el tipo de configuración de batalla a porcentaje y la tercera (sin llegar a hacer una partida) se trata de modificar la configuración de item a fracción y posteriormente añadir un item a cualquier carta en el menú inventario.
 
 Una vez hecho estas 3 acciones, debéis ir al siguiente cuestionario y responder a las preguntas que se encuentran dentro. Dentro se piden datos básicos como el email registrado en el videojuego, la edad y el sexo. Estos datos solo serán utilizados para extraer resultados del videojuego con diferentes usuarios, no se usarán para otros motivos ni se compartirán. 
 
