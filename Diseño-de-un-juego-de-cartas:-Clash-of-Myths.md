@@ -8,7 +8,7 @@ Para ello se deben seguir los siguientes puntos:
 1) En primer lugar, podéis descargar el APK del siguiente link:
 https://drive.google.com/file/d/1YL9124V-kxSiwTGdJHhF1qfm1ji0XMlA/view?usp=sharing
 
-2) Una vez realizado esto, debéis instalarlo dando permisos:
+2) Una vez realizado esto, debéis instalarlo dando permisos en ajustes de seguridad tal y como se puede ver en la siguiente imagen:
 [[https://github.com/fwilliams96/TFG/blob/master/Docs/OrigenDesconocido.jpg|alt=permisos]]
 
 
