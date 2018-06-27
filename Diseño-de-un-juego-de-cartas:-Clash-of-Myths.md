@@ -6,9 +6,6 @@ Mi nombre es Francisco Javier Williams Monardez, estoy cursando último año del
 Para ello se deben seguir los siguientes puntos:
 
 1) En primer lugar, podéis descargar el APK del siguiente link:
-https://drive.google.com/file/d/1YL9124V-kxSiwTGdJHhF1qfm1ji0XMlA/view?usp=sharing
-
-Si no os funciona, probad con el siguiente:
 https://drive.google.com/file/d/1YGMavrt8YtTWmsakrYBl_BNvx9_AP9dG/view?usp=sharing
 
 2) Una vez realizado esto, debéis instalarlo dando permisos en ajustes de seguridad, tal y como se puede ver en la siguiente imagen:
